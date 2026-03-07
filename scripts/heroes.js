@@ -1,5 +1,7 @@
 import { database } from "./database.js";
 
+const heroes = getHeroes();
+
 export const HeroList = () => {
   let heroHTML = "<ul>";
 
