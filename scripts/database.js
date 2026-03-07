@@ -10,23 +10,28 @@ export const database = {
       name: "Hyperspeed",
       power: "Super speed",
     },
+    {
+      id: 3,
+      name: "Nebula",
+      power: "Cosmic Blast",
+    },
   ],
 
   villains: [
     {
       id: 1,
-      name: "Magneto",
-      power: "",
+      name: "Night Viper",
+      power: "Venom Strike",
     },
     {
       id: 2,
-      name: "",
-      power: "",
+      name: "Iron Phantom",
+      power: "Phase Shift",
     },
     {
       id: 3,
-      name: "",
-      power: "",
+      name: "Shockwave",
+      power: "Sonic Blast",
     },
   ],
 };
