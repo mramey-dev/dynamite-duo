@@ -1,4 +1,4 @@
-import { database } from "./database.js";
+import { getHeroes } from "./database.js";
 
 const heroes = getHeroes();
 
